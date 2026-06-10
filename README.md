@@ -75,4 +75,7 @@ Edit `Config.lua` to customize camera, physics, and controls:
 ```lua
 Config.Camera.distance = 1.8;  -- Camera distance
 Config.Camera.fov = 60.0;      -- Fov
-```
+``` 
+
+/placeObject: https://streamable.com/ua990z 
+/placeScene: https://streamable.com/mxbb4y
