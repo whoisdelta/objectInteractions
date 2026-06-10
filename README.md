@@ -1,6 +1,6 @@
 # Object Interactions
 
-Have you ever seen a script showcase or youTube video with interactive object placement (like the Schedule 1 inspired drug scripts) and wondered how tf they manipulate world objects without NUI or some fancy library? It s simpler than you think, using the native cursor control you can do it easy asf. This resource is a standalone example that s easy to use and understand. It's a starting point for your own ideas, the only limit is your imagination. 
+Have you ever seen a script showcase or youtube video with interactive object placement (like the Schedule 1 inspired drug scripts) and wondered how tf they manipulate world objects without NUI or some fancy library? It s simpler than you think, using the native cursor control you can do it easy asf. This resource is a standalone example that s easy to use and understand. It's a starting point for your own ideas, the only limit is your imagination. 
 
 ## Features
 
